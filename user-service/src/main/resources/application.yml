@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: user-service
+
+# JWT Configuration - must match the API Gateway's secret
+jwt:
+  secret: mySecretKeyForJWTTokenGenerationMustBeAtLeast256BitsLong
+
+logging:
+  level:
+    com.example.userservice: DEBUG
+    org.springframework.security: DEBUG

@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+# JWT Configuration
+jwt:
+  # In production, use a secure secret stored in environment variables
+  secret: mySecretKeyForJWTTokenGenerationMustBeAtLeast256BitsLong
+  expiration: 3600000  # 1 hour in milliseconds
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.security: DEBUG

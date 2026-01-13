@@ -1,0 +1,15 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: product-service
+
+# JWT Configuration - must match the API Gateway's secret
+jwt:
+  secret: mySecretKeyForJWTTokenGenerationMustBeAtLeast256BitsLong
+
+logging:
+  level:
+    com.example.productservice: DEBUG
+    org.springframework.security: DEBUG
